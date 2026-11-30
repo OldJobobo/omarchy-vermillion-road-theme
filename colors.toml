@@ -1,0 +1,64 @@
+# Vermillion Road — Four-Ink Night Parade (OldJobobo)
+# Soot indigo, rice paper, seal vermilion, lantern brass, oxidized teal.
+# Canonical Omarchy 4.5+ semantic palette; mirrored in vermillion-road-base24.yaml.
+# ANSI slots are intentionally print-limited rather than spectral.
+mode = "dark"
+
+accent = "#d84b2f"
+cursor = "#f4e3b8"
+selection = "#142832"
+selection_foreground = "#061018"
+selection_background = "#e8ddbf"
+muted = "#526b70"
+
+# Native Hyprland window borders (rendered by Omarchy's hyprland.lua.tpl)
+hyprland_active_border = "rgba(b9422fff) rgba(d84b2fff) rgba(c89646ff) rgba(e8ddbfff) 35deg"
+hyprland_inactive_border = "rgba(425e6758)"
+
+# Soot-indigo surface ramp
+background = "#061018"
+dark_background = "#03090e"
+darker_background = "#010406"
+lighter_background = "#0b1921"
+
+# Rice-paper text ramp
+foreground = "#d9d0b8"
+dark_foreground = "#98a69e"
+light_foreground = "#e8ddbf"
+bright_foreground = "#f4e3b8"
+
+# Four-ink + oxidized-teal semantic roles (base08-base0F)
+red = "#b9422f"
+orange = "#d84b2f"
+yellow = "#c89646"
+green = "#9a743d"
+cyan = "#3e706b"
+blue = "#425e67"
+magenta = "#7e4635"
+brown = "#6e4534"
+
+# Bright ANSI companions (base12-base17)
+bright_red = "#e05b3d"
+bright_yellow = "#e2b45f"
+bright_green = "#b99354"
+bright_cyan = "#61918a"
+bright_blue = "#5c7880"
+bright_magenta = "#a35d43"
+
+# Explicit ANSI compatibility mirrors (identical to semantic roles above)
+color0 = "#061018"
+color1 = "#b9422f"
+color2 = "#9a743d"
+color3 = "#c89646"
+color4 = "#425e67"
+color5 = "#7e4635"
+color6 = "#3e706b"
+color7 = "#d9d0b8"
+color8 = "#526b70"
+color9 = "#e05b3d"
+color10 = "#b99354"
+color11 = "#e2b45f"
+color12 = "#5c7880"
+color13 = "#a35d43"
+color14 = "#61918a"
+color15 = "#f4e3b8"

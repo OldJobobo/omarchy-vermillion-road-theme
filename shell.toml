@@ -1,0 +1,146 @@
+# Vermillion Road — Four-Ink Night Parade
+# Rice-paper selections on soot-indigo story panels, marked with seal vermilion.
+
+[bar]
+background = "#061018"
+background-alpha = 0.93
+text = "#d9d0b8"
+active = "#d84b2f"
+scale-with-font = true
+size-horizontal = 28
+size-vertical = 30
+
+[hyprland]
+active-border = "#b9422f #d84b2f #c89646 #e8ddbf 35deg"
+active-border-foreground = "#d84b2f #e8ddbf 35deg"
+
+[controls]
+normal-color = "#d9d0b8"
+normal-fill-alpha = 0.03
+normal-border = "#425e67"
+normal-border-width = 1
+normal-border-alpha = 0.42
+hover-cursor-color = "#f4e3b8"
+hover-cursor-fill-alpha = 0.09
+hover-cursor-border = "#d84b2f"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.90
+focus-color = "#f4e3b8"
+focus-fill-alpha = 0.12
+focus-border = "hyprland.active-border"
+focus-border-width = 2
+focus-border-alpha = 1.0
+selected-color = "#e8ddbf"
+selected-fill-alpha = 0.20
+selected-border = "#d84b2f"
+selected-border-width = 1
+selected-border-alpha = 0.92
+pressed-fill-alpha = 0.98
+selection-fill-alpha = 0.94
+
+[spacing]
+scale = 0.97
+scale-with-font = true
+control-height = 30
+popup-row-height = 32
+panel-gap = 13
+panel-padding = 18
+popup-padding = 14
+
+[font]
+base-size = 12
+caption = 10
+body-small = 11
+body = 12
+subtitle = 13
+heading = 16
+
+[popups]
+background = "#0b1921"
+background-alpha = 0.94
+text = "#d9d0b8"
+border = "hyprland.active-border"
+border-alpha = 0.95
+border-width = 2
+
+[tooltip]
+background = "#0b1921"
+background-alpha = 0.98
+text = "#d9d0b8"
+border = "#425e67"
+border-alpha = 0.78
+
+[notifications]
+background = "#0b1921"
+background-alpha = 0.95
+text = "#d9d0b8"
+border = "hyprland.active-border"
+border-alpha = 0.96
+border-width = 2
+countdown = "#c89646"
+
+[launcher]
+background = "#0b1921"
+background-alpha = 0.93
+text = "#d9d0b8"
+border = "hyprland.active-border"
+border-alpha = 0.96
+border-width = 2
+scrim = "#03090e"
+scrim-alpha = 0.46
+selected-background = "#e8ddbf"
+selected-background-alpha = 0.94
+selected-text = "#061018"
+selected-border = "#d84b2f"
+selected-border-alpha = 0.94
+selected-border-width = 1
+
+[menu]
+background = "#0b1921"
+background-alpha = 0.94
+text = "#d9d0b8"
+border = "hyprland.active-border"
+border-alpha = 0.96
+border-width = 2
+scrim = "#03090e"
+scrim-alpha = 0.46
+selected-background = "#e8ddbf"
+selected-background-alpha = 0.94
+selected-text = "#061018"
+selected-border = "#d84b2f"
+selected-border-alpha = 0.94
+selected-border-width = 1
+
+[polkit]
+background = "#0b1921"
+background-alpha = 0.95
+text = "#d9d0b8"
+text-error = "#e05b3d"
+border = "hyprland.active-border"
+border-error = "#b9422f"
+border-alpha = 1.0
+scrim = "#03090e"
+scrim-alpha = 0.46
+accent = "#d84b2f"
+
+[lock]
+background = "#0b1921"
+background-alpha = 0.93
+text = "#d9d0b8"
+placeholder = "#98a69e"
+text-error = "#e05b3d"
+border = "#425e67"
+border-active = "hyprland.active-border"
+border-error = "#b9422f"
+border-alpha = 1.0
+selection = "#e8ddbf"
+selection-alpha = 0.88
+
+[image-picker]
+scrim = "#03090e"
+scrim-alpha = 0.46
+text = "#d9d0b8"
+selected-border = "#d84b2f"
+selected-border-alpha = 1.0
+unselected-border = "#425e67"
+unselected-border-alpha = 0.62
